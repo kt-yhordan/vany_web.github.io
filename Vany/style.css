@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+header {
+    background-color: black;
+    padding: 12px 40px; 
+}
+
+.navegacion-principal {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+
+.bloque-nav {
+    flex: 1; 
+    display: flex;
+    align-items: center;
+}
+
+.bloque-izq { gap: 40px; }
+.bloque-centro { justify-content: center; }
+.bloque-der { justify-content: flex-end; }
+
+/* 4. LOGO Y CATEGORÍAS */
+.foto-logo {
+    height: 38px;
+    width: auto;
+}
+
+.caja-categorias {
+    position: relative;
+    padding: 8px 15px;
+    cursor: pointer;
+    border-radius: 2px;
+    transition: background-color 1s;
+}
+
+.text-categorias {
+    color: white;
+    font-weight: 500;
+    font-size: 13.5px;
+    text-transform: uppercase;
+}
+
+/* Color rojo para el botón principal al pasar el cursor */
+.caja-categorias:hover {
+    background-color: #4a0000;
+    border: 1px solid white;
+}
+
+/* 5. MENÚ DESPLEGABLE */
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: black;
+    list-style: none;
+    min-width: 180px;
+    border: 1px solid white;
+    border-radius: 2px;
+    margin-top: 5px;
+    z-index: 1000;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 1s, visibility 1s;
+}
+
+.caja-categorias:hover .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+}
+
+.dropdown-menu li a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    padding: 10px 15px;
+    font-size: 14px;
+    transition: background-color 0.3s; /* Transición suave para el color */
+}
+
+/* ESTO ES LO QUE BUSCABAS: Rojo oscuro al pasar el cursor por cada opción */
+.dropdown-menu li a:hover {
+    background-color: #4a0000; 
+}
+
+/* 6. BUSCADOR Y LUPA */
+.contenedor-busqueda {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border-radius: 30px;
+    padding: 2px 18px; 
+    width: 100%;
+    max-width: 480px;    
+}
+
+.input-busqueda {
+    background: transparent;
+    border: none;
+    color: black;
+    outline: none;
+    font-weight: 500;
+    width: 100%;
+    padding: 5px 0;      
+    font-size: 13.5px;
+}
+
+.boton-lupa {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.icono-lupa {
+    width: 20px; 
+    height: 20px;
+    transition: transform 0.3s ease; 
+}
+
+.icono-lupa:hover {
+    transform: scale(1.2); 
+}
+
+/* 7. ICONOS PERFIL Y CARRITO */
+.opciones-usuario {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.icono-nav {
+    width: 44px;
+    height: 44px;
+    transition: transform 0.3s ease;
+}
+
+.icono-nav2 {
+    width: 34px;
+    height: 34px;
+    transition: transform 0.3s ease;
+}
+
+.icono-nav:hover {
+    transform: scale(1.2);
+}
+
+.icono-nav2:hover {
+    transform: scale(1.2);
+}
